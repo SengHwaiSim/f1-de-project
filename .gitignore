@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# FastF1 cache
+cache/
+
+# Data lake layers
+data/raw/
+data/bronze/
+data/silver/
+data/gold/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+venv/
+.env
+.env.*
+
+# VSCode configs
+.vscode/
+
+# Docker artifacts
+docker/volumes/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
